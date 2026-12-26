@@ -1,0 +1,302 @@
+<!DOCTYPE html>
+<html lang="sr">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0, viewport-fit=cover">
+<title>Evidencija radnih sati — Decembar 2026</title>
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Courier+Prime:ital,wght@0,400;0,700;1,400&display=swap" rel="stylesheet">
+<style>
+  :root{
+    --page-bg: #D9CBB0;
+    --card: #FBF7EC;
+    --ink: #2B2620;
+    --ink-soft: #877C68;
+    --rule-red: #B23B33;
+    --rule-blue: rgba(58,90,120,0.28);
+    --tab: #3A5A78;
+    --tab-text: #F2ECDD;
+  }
+
+  *{ box-sizing:border-box; }
+
+  html,body{
+    margin:0;
+    padding:0;
+    background:var(--page-bg);
+    color:var(--ink);
+    font-family:"Courier Prime", monospace;
+  }
+
+  .wrap{
+    max-width:460px;
+    margin:0 auto;
+    padding:44px 20px 70px;
+  }
+
+  .guide-card{
+    background:var(--tab);
+    color:var(--tab-text);
+    border-radius:2px;
+    padding:20px 24px;
+    margin-bottom:34px;
+    box-shadow:0 3px 10px rgba(43,38,32,0.2);
+  }
+
+  .guide-card .title{
+    font-weight:700;
+    font-size:1.25rem;
+    letter-spacing:0.02em;
+  }
+
+  .guide-card .subtitle{
+    font-size:0.78rem;
+    color:rgba(242,236,221,0.7);
+    margin-top:5px;
+    letter-spacing:0.04em;
+  }
+
+  .cards{
+    display:flex;
+    flex-direction:column;
+    gap:26px;
+  }
+
+  .card{
+    position:relative;
+  }
+
+  .card-tab{
+    display:inline-block;
+    background:var(--tab);
+    color:var(--tab-text);
+    font-size:0.78rem;
+    font-weight:700;
+    padding:5px 14px;
+    border-radius:2px 2px 0 0;
+    letter-spacing:0.02em;
+    position:relative;
+    left:18px;
+  }
+
+  .card-body{
+    background:var(--card);
+    border-radius:0 3px 3px 3px;
+    box-shadow:0 3px 8px rgba(43,38,32,0.14);
+    padding:0 22px 18px;
+    background-image:repeating-linear-gradient(
+      var(--card),
+      var(--card) 27px,
+      var(--rule-blue) 28px
+    );
+    background-position: 0 44px;
+  }
+
+  .card-header-rule{
+    border-top:2px solid var(--rule-red);
+    margin:0 -22px;
+    padding-top:14px;
+  }
+
+  .card-line1{
+    display:flex;
+    justify-content:space-between;
+    align-items:baseline;
+    margin-bottom:2px;
+    padding-left:12px;
+  }
+
+  .card-day{
+    font-weight:700;
+    font-size:1rem;
+  }
+
+  .card-date{
+    font-size:0.82rem;
+    color:var(--ink-soft);
+  }
+
+  .card-line2{
+    display:flex;
+    justify-content:space-between;
+    align-items:center;
+    padding-left:12px;
+    margin-top:28px;
+  }
+
+  .card-time{
+    font-size:1rem;
+  }
+
+  .card-time .dash{
+    color:var(--ink-soft);
+    margin:0 8px;
+  }
+
+  .card-hours{
+    font-weight:700;
+    font-size:1.05rem;
+    border-bottom:1px solid var(--ink);
+    padding-bottom:1px;
+    white-space:nowrap;
+  }
+
+  .card-note{
+    padding-left:12px;
+    margin-top:28px;
+    font-style:italic;
+    font-size:0.85rem;
+    color:#3A5A78;
+  }
+
+  .summary{
+    margin-top:44px;
+    padding-top:18px;
+    border-top:1px solid rgba(43,38,32,0.25);
+    display:flex;
+    justify-content:space-between;
+    align-items:flex-end;
+  }
+
+  .summary-label{
+    font-size:0.85rem;
+    color:var(--ink-soft);
+  }
+
+  .summary-value{
+    font-weight:700;
+    font-size:2rem;
+    border-bottom:3px double var(--ink);
+    padding-bottom:2px;
+    min-width:1ch;
+  }
+
+  @media (prefers-color-scheme: dark) {
+    :root:not([data-theme="light"]){
+      --page-bg: #1E1B16;
+      --card: #2A251E;
+      --ink: #ECE6D8;
+      --ink-soft: #A79C86;
+      --rule-blue: rgba(120,160,200,0.22);
+      --tab: #5A85AC;
+      --tab-text: #1E1B16;
+    }
+  }
+  :root[data-theme="dark"]{
+    --page-bg: #1E1B16;
+    --card: #2A251E;
+    --ink: #ECE6D8;
+    --ink-soft: #A79C86;
+    --rule-blue: rgba(120,160,200,0.22);
+    --tab: #5A85AC;
+    --tab-text: #1E1B16;
+  }
+
+  @media (max-width:400px){
+    .guide-card .title{ font-size:1.1rem; }
+    .card-body{ padding:0 16px 16px; }
+    .card-header-rule{ margin:0 -16px; }
+    .summary-value{ font-size:1.6rem; }
+  }
+</style>
+</head>
+<body>
+<div class="wrap">
+
+  <div class="guide-card">
+    <div class="title">Decembar 2026.</div>
+    <div class="subtitle">DODATNI RAD MAKSI 123</div>
+  </div>
+
+  <div class="cards" id="cards"></div>
+
+  <div class="summary">
+    <div class="summary-label">Ukupno odrađeno sati</div>
+    <div class="summary-value" id="total">0</div>
+  </div>
+
+</div>
+
+<script>
+  const dayNames = ["Nedelja","Ponedeljak","Utorak","Sreda","Četvrtak","Petak","Subota"];
+  const cardsEl = document.getElementById("cards");
+  const totalEl = document.getElementById("total");
+
+  // Odrađeni dani - dodaj/ukloni unose ovde po potrebi.
+  // Vreme se uvek unosi u 24-časovnom formatu (npr. "21:00", nikad "09:00 PM").
+  const entries = [
+    { day: 12, start: "14:00", end: "22:00", note: "" },
+    { day: 8, start: "15:30", end: "21:00", note: "" },
+    { day: 17, start: "14:00", end: "22:00", note: "" },
+    { day: 19, start: "14:00", end: "22:00", note: "" },
+    { day: 22, start: "14:00", end: "22:00", note: "" },
+    { day: 24, start: "14:00", end: "22:00", note: "" }
+  ];
+
+  function computeHours(start, end){
+    const [sh, sm] = start.split(":").map(Number);
+    const [eh, em] = end.split(":").map(Number);
+    let startMin = sh * 60 + sm;
+    let endMin = eh * 60 + em;
+    if(endMin <= startMin) endMin += 24 * 60; // noćna smena
+    return (endMin - startMin) / 60;
+  }
+
+  function formatHours(hrs){
+    return hrs.toFixed(1).replace(".", ",");
+  }
+
+  let total = 0;
+
+  entries
+    .sort((a, b) => a.day - b.day)
+    .forEach(entry => {
+      const dateObj = new Date(2026, 11, entry.day); // mesec 11 = decembar
+      const weekday = dateObj.getDay();
+      const hrs = computeHours(entry.start, entry.end);
+      total += hrs;
+
+      const card = document.createElement("div");
+      card.className = "card";
+
+      card.innerHTML = `
+        <div class="card-tab">${String(entry.day).padStart(2,"0")}.12.</div>
+        <div class="card-body">
+          <div class="card-header-rule"></div>
+          <div class="card-line1">
+            <span class="card-day">${dayNames[weekday]}</span>
+            <span class="card-date">${String(entry.day).padStart(2,"0")}.12.2026.</span>
+          </div>
+          <div class="card-line2">
+            <span class="card-time">${entry.start}<span class="dash">—</span>${entry.end}</span>
+            <span class="card-hours">= ${formatHours(hrs)} h</span>
+          </div>
+          ${entry.note ? `<div class="card-note">${entry.note}</div>` : ""}
+        </div>
+      `;
+
+      cardsEl.appendChild(card);
+    });
+
+  // Efekat "otkucavanja" konačnog zbira, kao na pisaćoj mašini
+  const finalText = formatHours(total) + " h";
+  const prefersReducedMotion = window.matchMedia("(prefers-reduced-motion: reduce)").matches;
+
+  if(prefersReducedMotion){
+    totalEl.textContent = finalText;
+  } else {
+    let i = 0;
+    totalEl.textContent = "";
+    const typer = setInterval(() => {
+      i++;
+      totalEl.textContent = finalText.slice(0, i);
+      if(i >= finalText.length){
+        clearInterval(typer);
+      }
+    }, 70);
+  }
+</script>
+
+</body>
+</html>
